@@ -14,3 +14,11 @@ This blog is going to look at how criminals online get personal details with fak
 https://www.netcraft.com/blog/5-real-examples-of-fake-login-pages-(and-how-to-spot-them) \
 https://www.cloudflare.com/learning/access-management/phishing-attack/ \
 https://pmc.ncbi.nlm.nih.gov/articles/PMC12913612/
+https://phishunt.io/suspicious/roblox/
+
+## Checkpoint 4: Findings
+
+### Setup and Research Method
+
+I used Google Chrome to browse through different misspelled websites, and I came across 2 actual phishing pages that stood out to me. A popular gift card processor website "vanillagift.com" misspelled as "vanellagift.com" redirected me to a suspicious website to "Check Gift Card Balance" with entries to put your gift card in to supposedly check its balance.
+The second website I found was a copy of the popular gaming website ROBLOX. It appears completely legit, just with the URL being differentiating from "roblox.com" to "roblox.com.bo". 
