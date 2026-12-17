@@ -20,5 +20,45 @@ https://phishunt.io/suspicious/roblox/
 
 ### Setup and Research Method
 
-I used Google Chrome to browse through different misspelled websites, and I came across 2 actual phishing pages that stood out to me. A popular gift card processor website "vanillagift.com" misspelled as "vanellagift.com" redirected me to a suspicious website to "Check Gift Card Balance" with entries to put your gift card in to supposedly check its balance.
+I used Google Chrome to browse through different misspelled websites, and I came across 2 actual phishing pages that stood out to me. A popular gift card processor website "vanillagift.com" misspelled as "vanellagift.com" redirected me to a suspicious website to "Check Gift Card Balance" with entries to put your gift card in to supposedly check its balance. \
 The second website I found was a copy of the popular gaming website ROBLOX. It appears completely legit, just with the URL being differentiating from "roblox.com" to "roblox.com.bo". 
+
+### Research Findings
+
+### vanellagift.com
+
+In the images below, the fake gift card website is shown. It tries to act like a legitimate gift card balance checker, however there are stark differences between the legitimate website versus the fake one.
+
+## Real
+<img width="2560" height="1271" alt="image" src="https://github.com/user-attachments/assets/af86c8c7-7a5f-4991-a3e4-81e3f88bad38" />
+
+In my research, the legitimate website appears to have proper branding and disclaimers, as well as many hyperlinks to different products they offer, which is standard for a legitimate company website.
+
+## Fake
+<img width="2560" height="1271" alt="image" src="https://github.com/user-attachments/assets/d354f4ef-8f79-492e-b190-c7f039f3ea97" />
+
+
+The fake website has none of these features apparent on the legitimate website. There is no branding, no hyperlinks and not even a "contact us" form of communication. The website is also just very barebones and looks illegitimate.
+
+### roblox.com.bo
+
+In the images below, the fake website is a step up from the previous phishing website featured in this project. 
+
+## Fake
+<img width="1999" height="993" alt="image" src="https://github.com/user-attachments/assets/96563a53-db5f-41c9-9007-fcd26e977c75" />
+
+<img width="1999" height="993" alt="image" src="https://github.com/user-attachments/assets/88d9c08e-e355-47d8-802b-335dac61bd4d" />
+
+## Real
+
+<img width="2560" height="1271" alt="image" src="https://github.com/user-attachments/assets/251aaf6e-09c4-4cd0-95b8-4d9467d8f38c" />
+
+The two real and fake websites are almost identical in appearance and if you aren't paying close attention to the URL, it is very easy to mistake the fake website as legit. 
+
+### In Conclusion
+
+There is no one way to tell if a website is a phishing website or not. Most of the time, there are one or more signs that it is illegitimate. The best way to combat against phishing attacks is to type in the URL on your own, NEVER click on suspicious links sent from unknown email addresses, and use your own judgement to determine if a website is safe or not. With the rise of AI and technology, website cloning and phishing methods are becoming more advanced by the day. 
+
+
+
+
